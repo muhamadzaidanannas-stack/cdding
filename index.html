@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nilai iqbal</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <div class="nilai-item">
+            <h1>Nilai Iqbal</h1>
+        </div>
+        <div class="nilai-item">
+            <p id="pabp">PABP</p>
+        </div>
+        <div class="nilai-item">
+            <p id="mtk">MATEMATIKA</p>
+        </div>
+        <div class="nilai-item">
+            <p id="dpk">DPK</p>
+        </div>
+        <div class="hasil">
+            <h4 id="hasil">NILAI AKHIR</h4>
+            <div class="grade" id="nilaiakhir"></div>
+        </div>
+    </div>
+    <script>
+        let pabp = 70;
+        let mtk = 82;
+        let dpk = 77;
+        let rataRata = (pabp + mtk + dpk) / 3;
+        let nilaiakhir;
+
+        if (rataRata >= 80 && rataRata <= 100) {
+            nilaiakhir = "A";
+        } else if (rataRata >= 75 && rataRata < 80) {
+            nilaiakhir = "B";
+        } else if (rataRata >= 65 && rataRata < 75) {
+            nilaiakhir = "C";
+        } else if (rataRata >= 45 && rataRata < 65) {
+            nilaiakhir = "D";
+        } else if (rataRata >= 0 && rataRata < 45) {
+            nilaiakhir = "E";
+        } else  { nilaiakhir = "K";
+        }
+
+        document.getElementById("pabp").textContent = "Nilai PABP: " + pabp;
+        document.getElementById("mtk").textContent = "Nilai MATEMATIKA: " + mtk;
+        document.getElementById("dpk").textContent = "Nilai DPK: " + dpk;
+        document.getElementById('nilaiakhir').textContent = nilaiakhir;
+    </script>
+
+</body>
+</html> 

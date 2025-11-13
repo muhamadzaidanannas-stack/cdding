@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <center>
+    <h1>Konversi detik ke jam</h1>
+    <label for="detik">detik</label>
+    <input type="number" id="detik" name="detik">
+    <button onclick="Konversi()">Konversi</button>
+    <p id="hasil"></p>
+    </center>
+    <script>
+        function Konversi() {
+            var detik = document.getElementById("detik").value;
+            var jam = Math.floor(detik / 60)
+            var sisadetik = detik % 3600
+            var menit = Math.floor(sisadetik / 60)
+            sisadetik = sisadetik % 60
+
+            document.getElementById("hasil").innerHTML = jam + "jam, " + menit + "menit, " + sisadetik + "detik, "
+        }
+    </script>
+    
+</body>
+</html>

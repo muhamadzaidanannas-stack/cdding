@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            background-color: plum;
+        }
+    </style>
+
+</head>
+<body>
+    <center>
+    <h1>Bilangan Modulus</h1>
+    <label>Masukan Bilangan :</label>
+    <input type="number" id="Modulus" style="width: 100px; margin-top: 10px;"><br><br>
+
+    <button onclick="TotalModulus()">Hitung Modulus</button><br>
+
+    <label>Bilangan Satuan :</label>
+    <input type="number" id="BilanganSatuan" style="width: 100px; margin-top: 10px;"><br><br>
+    
+    <label>Bilangan Puluhan :</label>
+    <input type="number" id="BilanganPuluhan" style="width: 100px; margin-top: 10px;"><br><br>
+
+    <label>Bilangan Ratusan :</label>
+    <input type="number" id="BilanganRatusan" style="width: 100px; margin-top: 10px;"><br><br>
+
+    <label>Bilangan Ribuan :</label>
+    <input type="number" id="BilanganRibuan" style="width: 100px; margin-top: 10px;"><br><br>
+
+    </center>
+
+    <script>
+    function TotalModulus() {
+        let Modulus = parseInt((document.getElementById("Modulus").value) || 0)
+
+        let BilanganSatuan = Modulus % 10
+        let BilanganPuluhan = Math.floor((Modulus % 100) / 10)
+        let BilanganRatusan = Math.floor((Modulus % 1000) / 100)
+        let BilanganRibuan = Math.floor((Modulus % 10000) / 1000)
+
+    document.getElementById("BilanganSatuan").value = BilanganSatuan
+    document.getElementById("BilanganPuluhan").value = BilanganPuluhan
+    document.getElementById("BilanganRatusan").value = BilanganRatusan
+    document.getElementById("BilanganRibuan").value = BilanganRibuan
+
+    }
+    </script>
+
+    
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: orange;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h1>Jeruk</h1><br>
+
+        <label>Masukan buah jeruk :</label>
+        <input type="number" id="jumlahbuahjeruk" style="width: 100px; margin-top: 10px;"><br><br>
+
+        <button onclick="TotalKG()">Hitung Total Jeruk</button><br>
+
+        <label>Harga Asli :</label>
+        <input type="number" id="HargaAsli" style="width: 100px; margin-top: 10px;" readonly><br>
+
+        <label>Harga Diskon :</label>
+        <input type="number" id="HargaDiskon" style="width: 100px; margin-top: 10px;" readonly><br>
+
+        <label>Harga Setelah Diskon :</label>
+        <input type="number" id="HargaSetelahDiskon" style="width: 100px; margin-top: 10px;" readonly><br>
+
+    </center>
+
+    <script>
+
+    function TotalKG(){
+        let Total = parseInt(document.getElementById("jumlahbuahjeruk").value) || 0;
+
+        let HargaAsli = Total * 500 * 10;
+        let HargaDiskon = HargaAsli * 0.05;
+        let HargaSetelahDiskon = (HargaAsli - HargaDiskon);
+
+        document.getElementById("HargaAsli").value = HargaAsli;
+        document.getElementById("HargaDiskon").value = HargaDiskon;        
+        document.getElementById("HargaSetelahDiskon").value = HargaSetelahDiskon;
+    }
+
+    </script>
+
+</body>
+</html>
